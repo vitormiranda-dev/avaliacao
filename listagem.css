@@ -1,0 +1,79 @@
+body {
+  padding-top: 5px;
+  background-color: #f8f9fa;
+}
+
+header {
+  z-index: 1030;
+}
+
+.logotipo img {
+  height: 20px;
+}
+
+/* Sidebar */
+.offcanvas-lg {
+  width: 220px;
+  background-color: #343a40;
+}
+
+.offcanvas-body .nav-link {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.offcanvas-body .nav-link:hover {
+  background-color: black;
+}
+
+.card {
+  border: none;
+  border-radius: 0.5rem;
+}
+
+/* Tabela mobile */
+.list-group-item {
+  padding: 1rem;
+  border-left: none;
+  border-right: none;
+}
+
+.list-group-item:first-child {
+  border-top: none;
+}
+
+.offcanvas-lg.offcanvas-start {
+  height: 100vh !important;
+  min-height: 100vh;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  transform: translateX(5px);
+  transition: all 0.3s ease;
+}
+.nav-link i {
+  transition: transform 0.3s ease;
+}
+.nav-link:hover i {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .navbar-brand img {
+    height: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    height: 14px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .btn[data-bs-toggle="tooltip"] {
+    pointer-events: auto;
+  }
+}
